@@ -1,6 +1,7 @@
 
 import './App.css';
-
+import React from 'react';
+import Food from './homework'
 
 
 function person(){
@@ -50,6 +51,10 @@ function person(){
       <button onClick={showenthusiasm} class="btn btn-primary">showEnthusiasm</button>
       </div>
       <p id='message'>Click the button to see my enthusiasm!. </p>
+
+    <div class="food">
+      <Food/>
+      </div>
 
     
 
